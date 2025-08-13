@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="car.css">
+</head>
+
+<body>
+    <div class="heteviNkar">
+        <div id="nkarId">
+            <img src="MAZDArx7-removebg-preview.png" alt="" id="afto1">
+            <h2 class="mazda">Mazda RX-7</h2>
+        </div>
+        <div class="input-row">
+            <input list="motorOptions" type="text" id="mator" placeholder="Motor Name or Type">
+            <datalist id="motorOptions">
+                <option value="V2">
+                <option value="V3">
+                <option value="V4">
+                <option value="V6">
+                <option value="V8">
+                <option value="V10">
+                <option value="V12">
+            </datalist>
+            <input type="number" id="km" placeholder="Distance (km)" min="1" step="any">
+        </div>
+
+        <div class="inputs-row">
+            <input type="text" id="power" placeholder="Horsepower (HP) ">
+            <input type="number" id="speed" placeholder="Speed (km/h)" min="1" step="any">
+        </div>
+       
+        <button type="button" id="btnResult">Result</button>
+        <h1 id="resultaat"></h1>
+    </div>
+
+  
+    <div class="tras">
+        <img id="afto2" src="Mazdarx7-removebg-preview(2).png" alt="">
+    </div>
+    <script src="car.js"></script>
+</body>
+
+</html>

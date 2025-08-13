@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+    font-family: sans-serif;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+.heteviNkar {
+    background-image: url('forestt.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+#afto1, #afto2 {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+#afto2 {
+    margin-left: 0px;
+    position: relative;
+    z-index: 2;
+}
+
+.tras {
+    background-color: #555; 
+    position: relative;
+    overflow: hidden;
+    height: 125px;
+}
+
+
+.tras::before,
+.tras::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 8px;
+    background: repeating-linear-gradient(
+        to right,
+        white 0,
+        white 20px,
+        transparent 20px,
+        transparent 40px
+    );
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+
+.tras::before {
+    top: 45%;
+}
+
+.tras::after {
+    top: 55%;
+}
+
+.mazda {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+}
+
+.input-row, .inputs-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 200px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff6600;
+    color: white;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s, transform 0.3s ease;
+}
+
+button:hover {
+    background-color: #e65c00;
+}
+
+#btnResult:hover {
+    transform: scale(1.3);
+}
+
+@media (max-width: 768px) {
+    .input-row, .inputs-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    input, button {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    h1, h2 {
+        font-size: 1.4em;
+    }
+
+    .mazda {
+        font-size: 1em;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 5px;
+    }
+
+    h1, h2 {
+        font-size: 1.2em;
+    }
+
+    input, button {
+        width: 100%;
+    }
+}
